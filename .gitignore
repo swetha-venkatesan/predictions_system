@@ -1,0 +1,12 @@
+# Ignore datasets
+movie-recommendation/dataset/
+
+# Ignore cache
+__pycache__/
+*.pyc
+
+# Ignore VS Code
+.vscode/
+
+# Ignore virtual env
+venv/

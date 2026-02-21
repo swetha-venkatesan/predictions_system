@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Movie Recommendation</title>
+</head>
+<body>
+    <h1>AI Movie Recommendation</h1>
+
+    <form action="/recommend" method="POST">
+        <input type="text" name="movie" placeholder="Enter a movie title" required>
+        <button type="submit">Get Recommendation</button>
+    </form>
+
+    {% if movie %}
+        <h2>Recommendations based on: <em>{{ movie }}</em></h2>
+        <ul>
+            {% for rec in recommendations %}
+                <li>{{ rec }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>
